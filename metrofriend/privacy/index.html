@@ -30,9 +30,9 @@
     font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
   main {
-    max-width: 680px;
+    max-width: none;
     margin: 0 auto;
-    padding: 48px 16px 72px;
+    padding: 48px clamp(16px, 5vw, 64px) 72px;
   }
   h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
   .meta { color: var(--muted); margin: 0 0 40px; font-size: 0.95rem; }
